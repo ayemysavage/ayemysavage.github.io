@@ -1,30 +1,31 @@
-# neondash
+# ayemysavage.github.io
 
-The build page for **NeonDash**, a Roblox endless runner: what the game does,
-how it was made, and the numbers behind it.
+Two pages on one GitHub Pages site.
 
-Mendez Holliday's own page — free AI courses, books, coloring books and the
-60-minute call — lives in the `mendez` repository and is served at
-https://ayemysavage.github.io/mendez/
+| Path | What it is |
+| --- | --- |
+| `/` | Mendez Holliday's page: free AI courses, books, coloring books, the 60-minute call |
+| `/neondash/` | The NeonDash game and build page |
 
-The page is one static HTML file, one stylesheet, one small script and the art.
-No build step. GitHub Pages serves `main` from the repository root.
-
-## Edit it
+## Edit the promo page (the root)
 
 - `index.html` — all the copy and links
-- `style.css` — the palette at the top of the file (`:root`)
-- `img/` — the game shot, the icon and the share image
+- `style.css` — the palette at the top (`:root`)
+- `img/mister-savage.jpg` — the character art
+- `favicon.svg` — the MH tile
 
-The theme is the AI course gradient: deep purple, violet, magenta, hot pink and
-orange, on cream pages with plum text.
+## Edit the game page (`neondash/`)
+
+- `neondash/index.html` — copy, links and the build facts' fallback numbers
+- `neondash/style.css` — the same palette
+- `neondash/img/` — the game shot, the icon and the share image
 
 ## The build facts look after themselves
 
-The numbers on the page (version, module count, check count, last commit, lanes,
-pads, reshuffle, run speed) are not typed into the HTML. `update-build.sh`
-reads them from the game repo one folder up and writes `build.json`; `main.js`
-puts them on the page.
+The numbers on the game page (version, module count, check count, last commit,
+lanes, pads, reshuffle, run speed) are not typed into the HTML. `update-build.sh`
+reads them from the game repo one folder up and writes `neondash/build.json`;
+`neondash/main.js` puts them on the page.
 
 The game repo calls that script from `.git/hooks/post-commit`, so a commit is
 all it takes. To run it by hand:
@@ -33,4 +34,4 @@ all it takes. To run it by hand:
 site/update-build.sh --push
 ```
 
-Without `--push` it writes and commits `build.json` but leaves it local.
+Without `--push` it writes and commits `neondash/build.json` but leaves it local.

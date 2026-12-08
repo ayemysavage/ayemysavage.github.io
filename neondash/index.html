@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeonDash — the build of a Roblox neon runner</title>
+<meta name="description" content="NeonDash is a free neon runner for Roblox. Strafe, jump, roll and dash down a tunnel that changes every hour. This page is the build: what the game does, how it was made, and the numbers behind it.">
+<meta property="og:title" content="NeonDash — a neon runner for Roblox">
+<meta property="og:description" content="A tunnel that reshuffles every hour. Five lanes, five jumps, seven race pads. Made in the open.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="img/icon-256.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+<a class="skip" href="#game">Skip to the game</a>
+
+<header class="topbar" id="top">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="NeonDash, top of page">
+      <img class="brand-mark" src="img/icon-256.png" alt="" width="34" height="34">
+      <span class="brand-text">NeonDash</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#game">The game</a>
+      <a href="#build">How it was built</a>
+      <a href="#maker">Who made it</a>
+      <a href="https://ayemysavage.github.io/">Mendez</a>
+    </nav>
+    <a class="btn btn-small" href="#game">Start at the top</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero-wrap wrap">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow on-dark">A Roblox game by Mendez Holliday</p>
+        <h1>Neon<span>Dash</span></h1>
+        <p class="lede">Your body runs itself down a neon tunnel. You strafe, jump, roll and dash. Chain five jumps and flip through the air. Collect coins, build a streak, and race four other people down the same track.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#game">Look at the game</a>
+          <a class="btn btn-ghost" href="https://ayemysavage.github.io/">More from Mendez</a>
+        </div>
+        <p class="tiny">The place is private for now. Ask me for the link and I will open it.</p>
+        <dl class="stats">
+          <div><dt>Lanes</dt><dd data-build="lanes">5</dd></div>
+          <div><dt>Race pads</dt><dd data-build="pads">7</dd></div>
+          <div><dt>Reshuffle</dt><dd data-build="layout">1 hr</dd></div>
+          <div><dt>Build</dt><dd data-build="version">v0.0.14.114</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-shot">
+        <img src="img/gameplay.jpg" alt="Five runners on five neon lanes inside the tunnel: hoops above, magenta blocks and gates on the track, coins on the right, and a pink NEONDASH sign on the wall." width="1344" height="756" fetchpriority="high">
+        <figcaption>A race in the tunnel: five lanes, hoop gates, coins and blocks.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- THE GAME -->
+  <section class="section wrap" id="game">
+    <div class="section-head">
+      <p class="eyebrow">The game</p>
+      <h2>What you do in the tunnel</h2>
+      <p class="section-lede">One run is one clean line. The track gets harder as you go, and every hazard asks for a different move.</p>
+    </div>
+    <div class="grid cols-3">
+      <article class="card">
+        <span class="pip" aria-hidden="true"></span>
+        <h3>Strafe, jump, roll, dash</h3>
+        <p>The body runs at <span data-build="speed">34</span> studs a second. You steer and you time it. Two strikes send you back to the start, so a run is about clean lines, not luck.</p>
+      </article>
+      <article class="card">
+        <span class="pip" aria-hidden="true"></span>
+        <h3>Chain five jumps, land a flip</h3>
+        <p>Press again on the beat to climb from two jumps to five. Every jump in the chain becomes a trick. The server pays a flip by how high you rose, never by your own count.</p>
+      </article>
+      <article class="card">
+        <span class="pip" aria-hidden="true"></span>
+        <h3>Roll under the gate</h3>
+        <p>A roll gate covers one to three lanes, not all five. Rolling is the short line. Strafing around it is the clean one.</p>
+      </article>
+      <article class="card">
+        <span class="pip" aria-hidden="true"></span>
+        <h3>Dash a lane</h3>
+        <p>A short burst sideways, or straight down the course. Two charges in a solo run, one in a race. Spent charges rebuild, and a green pad throws you forward through five coins.</p>
+      </article>
+      <article class="card">
+        <span class="pip" aria-hidden="true"></span>
+        <h3>Fly through the crown ring</h3>
+        <p>Every eighth chunk hangs a ring above the track. Its hole starts higher than a four-jump chain can reach, and ten coins sit inside it.</p>
+      </article>
+      <article class="card">
+        <span class="pip" aria-hidden="true"></span>
+        <h3>Race on a pad</h3>
+        <p>Seven pads stand around the lobby. A race takes five. Your place is the furthest point you reached, so a fall does not erase the run.</p>
+      </article>
+      <article class="card">
+        <span class="pip" aria-hidden="true"></span>
+        <h3>Spend coins in the lobby</h3>
+        <p>Boost, double score and shield. Every price climbs by half again inside a run, so a stack is a choice. Trails and auras stay yours.</p>
+      </article>
+      <article class="card">
+        <span class="pip" aria-hidden="true"></span>
+        <h3>Come back tomorrow</h3>
+        <p>Daily goals for distance, coins, a top-three race and a crown ring. Clear the day and the streak pays a little more, up to seven days.</p>
+      </article>
+      <article class="card">
+        <span class="pip" aria-hidden="true"></span>
+        <h3>See where you stand</h3>
+        <p>Three boards in the menu: all time, today, and this layout. Read them by distance, points or time.</p>
+      </article>
+    </div>
+    <p class="note">Phones and tablets get touch buttons. A controller works too. The run HUD keeps only what you need to keep playing.</p>
+  </section>
+
+  <!-- HOW IT WAS BUILT -->
+  <section class="section section-tint" id="build">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Made in the open</p>
+        <h2>How it was built</h2>
+        <p class="section-lede">NeonDash is <span data-build="modules">42</span> Luau modules and one Rojo project, built with an AI agent. The rule is simple: the server owns every number that scores, and the client owns only the body it moves.</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p>I write the brief. I play each build and report back what feels wrong. Buffy, an AI agent, writes the code, runs the checks and publishes the version.</p>
+          <p>That order matters. A person decides what the game should feel like. The agent does the typing, the tests and the upload. Every change is a commit with a reason, and every upload is a version number you can check.</p>
+          <div class="callout">
+            <strong>Measured, not guessed.</strong>
+            <p>Flip points are sized from the real jump arc. The jump chain was simulated, then the numbers were placed where a chain actually lands. The comment in the code says why each value has that value.</p>
+          </div>
+        </div>
+        <ul class="facts">
+          <li><span data-build="modules">42</span> Luau modules. Strict mode in every file.</li>
+          <li><span>0</span> npm packages, bundlers or CI jobs. Nothing outside <code>src</code> ships.</li>
+          <li><span>Seed</span> The course comes from one seed, so every player and every server sees the same tunnel.</li>
+          <li><span data-build="harnesses">9</span> small Luau scripts check the math. One runs a whole race through the real server code.</li>
+          <li><span data-build="published">114</span> published versions so far. The menu shows the build you are playing.</li>
+          <li><span data-build="layout">1 hr</span> per layout. The tunnel reshuffles on a clock the menu counts down.</li>
+        </ul>
+      </div>
+      <p class="note">Scripts check the math, not the look. A person checks layout and feel by hand. If something in the tunnel reads wrong, that is a report I want.</p>
+      <p class="updated">Last change: <strong data-build="commit">the latest commit</strong> <span aria-hidden="true">·</span> <span data-build="commitDate"></span>. Every number here is read from the game repo when it changes.</p>
+    </div>
+  </section>
+
+  <!-- WHO MADE IT -->
+  <section class="section wrap" id="maker">
+    <div class="maker">
+      <p class="eyebrow on-dark">Who made it</p>
+      <h2>Mendez Holliday</h2>
+      <p class="maker-byline">Author, Professional, and Human.</p>
+      <p>He writes about reentry and self-mastery, makes free AI courses in plain words, and builds in the open. NeonDash is one of those builds, made with an AI agent called Buffy.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="https://ayemysavage.github.io/">Books, courses and the call</a>
+        <a class="btn btn-ghost" href="https://www.tiktok.com/@therealmendezholliday" target="_blank" rel="noopener">One video a day</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="closing">The magic is in the sharing.</p>
+    <div class="footer-row">
+      <div>
+        <p class="footer-strong">NeonDash</p>
+        <p>A Roblox game by Mendez Holliday. Built with Buffy. Current build <span data-build="version">v0.0.14.114</span>.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#game">The game</a>
+        <a href="#build">How it was built</a>
+        <a href="#maker">Who made it</a>
+        <a href="https://ayemysavage.github.io/">Mendez</a>
+      </nav>
+    </div>
+    <p class="footer-small">Follow <a href="https://www.tiktok.com/@therealmendezholliday" target="_blank" rel="noopener">@therealmendezholliday</a> for one talking video a day.</p>
+  </div>
+</footer>
+
+<script src="main.js?v=4"></script>
+</body>
+</html>

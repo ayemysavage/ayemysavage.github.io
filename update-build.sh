@@ -13,7 +13,7 @@ GAME="$(cd "$SITE/.." && pwd)"
 PUSH="no"
 [ "${1:-}" = "--push" ] && PUSH="yes"
 
-python3 - "$GAME" "$SITE/build.json" <<'PY'
+python3 - "$GAME" "$SITE/neondash/build.json" <<'PY'
 import datetime
 import json
 import pathlib
@@ -92,7 +92,7 @@ print(f"{out.name}: {data['version']} · {modules} modules · {harnesses} checks
 PY
 
 cd "$SITE"
-git add build.json
+git add neondash/build.json
 if ! git diff --cached --quiet; then
   git -c user.name="MR SJS" -c user.email="ayemysavage@users.noreply.github.com" \
     commit -q -m "Refresh the build facts from the game repo"
