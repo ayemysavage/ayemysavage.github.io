@@ -1,7 +1,11 @@
 # neondash
 
-The promo page for **NeonDash**, a Roblox endless runner, and for Mendez
-Holliday's free AI courses, books and coaching call.
+The build page for **NeonDash**, a Roblox endless runner: what the game does,
+how it was made, and the numbers behind it.
+
+Mendez Holliday's own page — free AI courses, books, coloring books and the
+60-minute call — lives in the `mendez` repository and is served at
+https://ayemysavage.github.io/mendez/
 
 The page is one static HTML file, one stylesheet, one small script and the art.
 No build step. GitHub Pages serves `main` from the repository root.
@@ -10,7 +14,7 @@ No build step. GitHub Pages serves `main` from the repository root.
 
 - `index.html` — all the copy and links
 - `style.css` — the palette at the top of the file (`:root`)
-- `img/` — the hero art, the Mister Savage art and the share image
+- `img/` — the game shot, the icon and the share image
 
 The theme is the AI course gradient: deep purple, violet, magenta, hot pink and
 orange, on cream pages with plum text.
@@ -30,8 +34,3 @@ site/update-build.sh --push
 ```
 
 Without `--push` it writes and commits `build.json` but leaves it local.
-
-## Links used
-
-Amazon links go straight to the book page, never to a search result. The free
-courses and the coaching call both go to `ayemendez.gumroad.com`.
