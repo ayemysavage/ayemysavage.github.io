@@ -176,6 +176,16 @@ a { color: var(--violet); }
   margin-top: .8rem; font-size: .8rem; color: rgba(255, 255, 255, .72);
 }
 
+/* The wide play shot spans the whole panel under the copy, so the header shows
+   the real game and not only art. */
+.hero-shot { grid-column: 1 / -1; margin: 0; }
+.hero-shot img {
+  width: 100%; border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, .38);
+  box-shadow: 0 30px 60px -34px rgba(12, 2, 32, .95);
+}
+.hero-shot figcaption { margin-top: .8rem; font-size: .8rem; color: rgba(255, 255, 255, .72); }
+
 /* ---------- sections ---------- */
 
 .section { padding: clamp(56px, 8vw, 96px) 0 0; }
