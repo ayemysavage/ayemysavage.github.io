@@ -72,9 +72,7 @@ a { color: var(--violet); }
 }
 .brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; margin-right: auto; }
 .brand-mark {
-  width: 34px; height: 34px; border-radius: 10px; background: var(--grad);
-  color: #fff; font-weight: 800; font-size: .82rem; letter-spacing: .02em;
-  display: grid; place-items: center;
+  width: 34px; height: 34px; border-radius: 10px; object-fit: cover;
   box-shadow: 0 8px 18px -10px rgba(255, 46, 136, .9);
 }
 .brand-text { font-weight: 800; color: var(--plum); font-size: 1.06rem; letter-spacing: -0.01em; }
@@ -119,9 +117,8 @@ a { color: var(--violet); }
   background: var(--grad);
   border-radius: 34px;
   padding: clamp(28px, 4.4vw, 64px);
-  display: grid; grid-template-columns: 1.08fr .92fr;
-  gap: clamp(28px, 4vw, 56px);
-  align-items: center;
+  display: flex; flex-direction: column;
+  gap: clamp(24px, 3.4vw, 44px);
   color: #fff;
   box-shadow: 0 40px 80px -50px rgba(43, 10, 94, .9);
 }
@@ -149,7 +146,8 @@ a { color: var(--violet); }
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; color: transparent;
 }
-.lede { font-size: 1.1rem; color: rgba(255, 255, 255, .93); max-width: 34ch; }
+.hero-copy { max-width: 66ch; }
+.lede { font-size: 1.1rem; color: rgba(255, 255, 255, .93); max-width: 58ch; }
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.5rem 0 .9rem; }
 .tiny { font-size: .82rem; color: rgba(255, 255, 255, .72); }
@@ -166,19 +164,8 @@ a { color: var(--violet); }
 }
 .stats dd { margin: 0; font-weight: 800; font-size: 1.16rem; color: #fff; }
 
-.hero-art { margin: 0; }
-.hero-art img {
-  width: 100%; border-radius: 20px;
-  border: 1px solid rgba(255, 255, 255, .38);
-  box-shadow: 0 30px 60px -30px rgba(12, 2, 32, .95);
-}
-.hero-art figcaption {
-  margin-top: .8rem; font-size: .8rem; color: rgba(255, 255, 255, .72);
-}
-
-/* The wide play shot spans the whole panel under the copy, so the header shows
-   the real game and not only art. */
-.hero-shot { grid-column: 1 / -1; margin: 0; }
+/* The header carries one picture: the game as it plays, five runners wide. */
+.hero-shot { margin: 0; }
 .hero-shot img {
   width: 100%; border-radius: 20px;
   border: 1px solid rgba(255, 255, 255, .38);
@@ -217,6 +204,11 @@ a { color: var(--violet); }
   margin-top: 1.8rem; font-size: .9rem; color: var(--muted);
   border-left: 3px solid var(--orange); padding-left: .95rem; max-width: 70ch;
 }
+.updated {
+  margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--lavender-line);
+  font-size: .87rem; color: var(--muted); max-width: 72ch;
+}
+.updated strong { color: var(--plum); }
 
 /* ---------- build ---------- */
 
@@ -374,8 +366,6 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .88em;
 /* ---------- responsive ---------- */
 
 @media (max-width: 1000px) {
-  .hero { grid-template-columns: 1fr; }
-  .hero-art { max-width: 520px; }
   .split, .about { grid-template-columns: 1fr; }
   .about-art { max-width: 400px; }
   .coach { grid-template-columns: 1fr; }

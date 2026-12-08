@@ -9,8 +9,8 @@
 <meta property="og:description" content="A tunnel that reshuffles every hour. Five lanes, five jumps, seven race pads. Made in the open.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/og.jpg">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="icon" href="img/icon-256.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-256.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -23,7 +23,7 @@
 <header class="topbar" id="top">
   <div class="wrap topbar-in">
     <a class="brand" href="#top" aria-label="NeonDash, top of page">
-      <span class="brand-mark" aria-hidden="true">ND</span>
+      <img class="brand-mark" src="img/icon-256.png" alt="" width="34" height="34">
       <span class="brand-text">NeonDash</span>
     </a>
     <nav class="nav" id="nav" aria-label="Main">
@@ -55,16 +55,12 @@
         </div>
         <p class="tiny">The place is private for now. Ask me for the link and I will open it.</p>
         <dl class="stats">
-          <div><dt>Lanes</dt><dd>5</dd></div>
-          <div><dt>Race pads</dt><dd>7</dd></div>
-          <div><dt>Reshuffle</dt><dd>1 hr</dd></div>
-          <div><dt>Build</dt><dd>v0.0.14.114</dd></div>
+          <div><dt>Lanes</dt><dd data-build="lanes">5</dd></div>
+          <div><dt>Race pads</dt><dd data-build="pads">7</dd></div>
+          <div><dt>Reshuffle</dt><dd data-build="layout">1 hr</dd></div>
+          <div><dt>Build</dt><dd data-build="version">v0.0.14.114</dd></div>
         </dl>
       </div>
-      <figure class="hero-art">
-        <img src="img/game-art.jpg" alt="The NEONDASH mark above a racer flipping through a neon tunnel of hoops, blocks and gates." width="760" height="760" fetchpriority="high">
-        <figcaption>Mid-flip, over the track.</figcaption>
-      </figure>
       <figure class="hero-shot">
         <img src="img/gameplay.jpg" alt="Five runners on five neon lanes inside the tunnel: hoops above, magenta blocks and gates on the track, coins on the right, and a pink NEONDASH sign on the wall." width="1344" height="756">
         <figcaption>A race in the tunnel: five lanes, hoop gates, coins and blocks.</figcaption>
@@ -83,7 +79,7 @@
       <article class="card">
         <span class="pip" aria-hidden="true"></span>
         <h3>Strafe, jump, roll, dash</h3>
-        <p>The body runs at 34 studs a second. You steer and you time it. Two strikes send you back to the start, so a run is about clean lines, not luck.</p>
+        <p>The body runs at <span data-build="speed">34</span> studs a second. You steer and you time it. Two strikes send you back to the start, so a run is about clean lines, not luck.</p>
       </article>
       <article class="card">
         <span class="pip" aria-hidden="true"></span>
@@ -135,7 +131,7 @@
       <div class="section-head">
         <p class="eyebrow">Made in the open</p>
         <h2>How it was built</h2>
-        <p class="section-lede">NeonDash is 42 Luau modules and one Rojo project, built with an AI agent. The rule is simple: the server owns every number that scores, and the client owns only the body it moves.</p>
+        <p class="section-lede">NeonDash is <span data-build="modules">42</span> Luau modules and one Rojo project, built with an AI agent. The rule is simple: the server owns every number that scores, and the client owns only the body it moves.</p>
       </div>
       <div class="split">
         <div class="prose">
@@ -147,15 +143,16 @@
           </div>
         </div>
         <ul class="facts">
-          <li><span>42</span> Luau modules. Strict mode in every file.</li>
+          <li><span data-build="modules">42</span> Luau modules. Strict mode in every file.</li>
           <li><span>0</span> npm packages, bundlers or CI jobs. Nothing outside <code>src</code> ships.</li>
           <li><span>Seed</span> The course comes from one seed, so every player and every server sees the same tunnel.</li>
-          <li><span>6</span> small Luau scripts check the math. One runs a whole race through the real server code.</li>
-          <li><span>114</span> published versions so far. The menu shows the build you are playing.</li>
-          <li><span>1</span> hour per layout. The tunnel reshuffles on a clock the menu counts down.</li>
+          <li><span data-build="harnesses">9</span> small Luau scripts check the math. One runs a whole race through the real server code.</li>
+          <li><span data-build="published">114</span> published versions so far. The menu shows the build you are playing.</li>
+          <li><span data-build="layout">1 hr</span> per layout. The tunnel reshuffles on a clock the menu counts down.</li>
         </ul>
       </div>
       <p class="note">Scripts check the math, not the look. A person checks layout and feel by hand. If something in the tunnel reads wrong, that is a report I want.</p>
+      <p class="updated">Last change: <strong data-build="commit">the latest commit</strong> <span aria-hidden="true">·</span> <span data-build="commitDate"></span>. Every number here is read from the game repo when it changes.</p>
     </div>
   </section>
 
@@ -327,7 +324,7 @@
     <div class="footer-row">
       <div>
         <p class="footer-strong">NeonDash</p>
-        <p>A Roblox game by Mendez Holliday. Built with Buffy. Current build v0.0.14.114.</p>
+        <p>A Roblox game by Mendez Holliday. Built with Buffy. Current build <span data-build="version">v0.0.14.114</span>.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="#game">The game</a>

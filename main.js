@@ -18,6 +18,24 @@
     });
   }
 
+  // The build facts come from build.json, which update-build.sh writes from the
+  // game repo. If the file is missing, the numbers already in the page stay.
+  var fields = document.querySelectorAll("[data-build]");
+
+  if (fields.length && window.fetch) {
+    fetch("build.json", { cache: "no-store" })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (!data) return;
+        fields.forEach(function (el) {
+          var value = data[el.getAttribute("data-build")];
+          if (value === undefined || value === null || value === "") return;
+          el.textContent = String(value);
+        });
+      })
+      .catch(function () {});
+  }
+
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var blocks = Array.prototype.slice.call(
     document.querySelectorAll(".section-head, .card, .facts li, .prose p, .callout, .about-copy, .coach-copy, .soon")
