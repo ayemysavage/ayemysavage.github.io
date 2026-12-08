@@ -1,5 +1,5 @@
-/* Small helpers only: the menu on a phone, and a soft reveal as sections
-   arrive. The page works with JavaScript off. */
+/* Small helpers only: the menu on a phone, and the build facts. The page works
+   with JavaScript off, so nothing here may hide content. */
 
 (function () {
   var toggle = document.getElementById("navToggle");
@@ -35,23 +35,4 @@
       })
       .catch(function () {});
   }
-
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var blocks = Array.prototype.slice.call(
-    document.querySelectorAll(".section-head, .card, .facts li, .prose p, .callout, .about-copy, .coach-copy, .soon")
-  );
-
-  if (reduce || !("IntersectionObserver" in window)) return;
-
-  blocks.forEach(function (el) { el.classList.add("reveal"); });
-
-  var seen = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add("in");
-      seen.unobserve(entry.target);
-    });
-  }, { rootMargin: "0px 0px -60px 0px", threshold: 0.08 });
-
-  blocks.forEach(function (el) { seen.observe(el); });
 })();
