@@ -421,3 +421,6 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .88em;
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* A jump to a section should stop below the sticky bar, not under it. */
+section[id] { scroll-margin-top: 96px; }
