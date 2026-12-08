@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NeonDash — a neon runner for Roblox, by Mendez Holliday</title>
-<meta name="description" content="NeonDash is a free neon runner for Roblox. Strafe, jump, roll and dash down a tunnel that changes every hour. Made in the open by Mendez Holliday and Buffy. Free AI courses, books and a 60-minute call.">
+<title>NeonDash — the build of a Roblox neon runner</title>
+<meta name="description" content="NeonDash is a free neon runner for Roblox. Strafe, jump, roll and dash down a tunnel that changes every hour. This page is the build: what the game does, how it was made, and the numbers behind it.">
 <meta property="og:title" content="NeonDash — a neon runner for Roblox">
 <meta property="og:description" content="A tunnel that reshuffles every hour. Five lanes, five jumps, seven race pads. Made in the open.">
 <meta property="og:type" content="website">
@@ -29,11 +29,10 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="#game">The game</a>
       <a href="#build">How it was built</a>
-      <a href="#mendez">Mendez</a>
-      <a href="#courses">Free courses</a>
-      <a href="#books">Books</a>
+      <a href="#maker">Who made it</a>
+      <a href="https://ayemysavage.github.io/mendez/">Mendez</a>
     </nav>
-    <a class="btn btn-small" href="#courses">Start free</a>
+    <a class="btn btn-small" href="#game">Start at the top</a>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
@@ -51,7 +50,7 @@
         <p class="lede">Your body runs itself down a neon tunnel. You strafe, jump, roll and dash. Chain five jumps and flip through the air. Collect coins, build a streak, and race four other people down the same track.</p>
         <div class="hero-actions">
           <a class="btn btn-light" href="#game">Look at the game</a>
-          <a class="btn btn-ghost" href="#courses">Start with a free course</a>
+          <a class="btn btn-ghost" href="https://ayemysavage.github.io/mendez/">More from Mendez</a>
         </div>
         <p class="tiny">The place is private for now. Ask me for the link and I will open it.</p>
         <dl class="stats">
@@ -62,7 +61,7 @@
         </dl>
       </div>
       <figure class="hero-shot">
-        <img src="img/gameplay.jpg" alt="Five runners on five neon lanes inside the tunnel: hoops above, magenta blocks and gates on the track, coins on the right, and a pink NEONDASH sign on the wall." width="1344" height="756">
+        <img src="img/gameplay.jpg" alt="Five runners on five neon lanes inside the tunnel: hoops above, magenta blocks and gates on the track, coins on the right, and a pink NEONDASH sign on the wall." width="1344" height="756" fetchpriority="high">
         <figcaption>A race in the tunnel: five lanes, hoop gates, coins and blocks.</figcaption>
       </figure>
     </div>
@@ -135,7 +134,7 @@
       </div>
       <div class="split">
         <div class="prose">
-          <p>I write the brief. I play each build and report back what feels wrong. Buffy, an AI agent, writes the code, runs the checks and publishes the version. This page came out of the same work.</p>
+          <p>I write the brief. I play each build and report back what feels wrong. Buffy, an AI agent, writes the code, runs the checks and publishes the version.</p>
           <p>That order matters. A person decides what the game should feel like. The agent does the typing, the tests and the upload. Every change is a commit with a reason, and every upload is a version number you can check.</p>
           <div class="callout">
             <strong>Measured, not guessed.</strong>
@@ -156,162 +155,17 @@
     </div>
   </section>
 
-  <!-- MENDEZ -->
-  <section class="section dark" id="mendez">
-    <div class="wrap">
-      <div class="about">
-        <figure class="about-art">
-          <img src="img/mister-savage.jpg" alt="Mister Savage: a blue-skinned, muscled man with pointed ears, a black goatee and a high ponytail with a gold band. Gold bracers, a gold belt with a glowing blue gem, dark navy pants, bare feet, a blue flame above one finger." width="565" height="760">
-          <figcaption>Mister Savage, the powered-up form in <em>Chronicles of Mister Savage</em>. He is a man, not a genie.</figcaption>
-        </figure>
-        <div class="about-copy">
-          <p class="eyebrow on-dark">About the maker</p>
-          <h2>Mendez Holliday</h2>
-          <p class="byline">Author, Professional, and Human.</p>
-          <p>Mendez is an author and creator. A Bahá'í man and a citizen of earth. Cancer survivor. Father. He documents reentry and self-mastery in real time and builds in the open: books first, audience second, income from work that lasts.</p>
-          <p>He makes one talking video a day on TikTok, YouTube and Instagram. He builds games like this one to show what a person can do with an AI agent and a clear brief.</p>
-          <p class="quiet">I didn't get here alone.</p>
-          <p class="tagline">The magic is in the sharing.</p>
-          <div class="socials">
-            <a href="https://www.tiktok.com/@therealmendezholliday" target="_blank" rel="noopener">TikTok</a>
-            <a href="https://www.youtube.com/@therealmendezholliday" target="_blank" rel="noopener">YouTube</a>
-            <a href="https://www.instagram.com/therealmendezholliday" target="_blank" rel="noopener">Instagram</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- COURSES -->
-  <section class="section wrap" id="courses">
-    <div class="section-head">
-      <p class="eyebrow">Start here — free</p>
-      <h2>Free AI courses, in plain words</h2>
-      <p class="section-lede">Learn to use AI agents safely and get real work done. Step by step, in words a person actually says out loud. Each course is free. You can pay what you want.</p>
-    </div>
-    <div class="grid cols-3">
-      <article class="card course">
-        <p class="kicker">Free · pay what you want</p>
-        <h3>AI Agent Basics: Get Real Work Done, Safely</h3>
-        <p>The front door. What an agent is and how to use one without handing over the wheel.</p>
-        <a class="link" href="https://ayemendez.gumroad.com" target="_blank" rel="noopener">Open on Gumroad <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card course">
-        <p class="kicker">Free</p>
-        <h3>Using AI Agents Safely and Confidently</h3>
-        <p>For seniors. The same moves, at a pace that leaves room to ask.</p>
-        <a class="link" href="https://ayemendez.gumroad.com" target="_blank" rel="noopener">Open on Gumroad <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card course">
-        <p class="kicker">Free · pay what you want</p>
-        <h3>AI Agents Advanced: Connect, Automate, and Build</h3>
-        <p>Connect your tools. Let an agent do the work you repeat.</p>
-        <a class="link" href="https://ayemendez.gumroad.com" target="_blank" rel="noopener">Open on Gumroad <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card course">
-        <p class="kicker">Free · pay what you want</p>
-        <h3>AI Agents for Business: Win Time, Serve Clients, Stay in Control</h3>
-        <p>Win time, serve clients, stay in control.</p>
-        <a class="link" href="https://ayemendez.gumroad.com" target="_blank" rel="noopener">Open on Gumroad <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card course">
-        <p class="kicker">Free · pay what you want</p>
-        <h3>AI Agent Courses — Facilitator Package</h3>
-        <p>Run the courses with a group.</p>
-        <a class="link" href="https://ayemendez.gumroad.com" target="_blank" rel="noopener">Open on Gumroad <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card course course-next">
-        <p class="kicker">Next step</p>
-        <h3>Finished a course?</h3>
-        <p>Take one book, or book the hour. Both are on this page, a little further down.</p>
-        <a class="link" href="#books">See the books <span aria-hidden="true">→</span></a>
-      </article>
-    </div>
-  </section>
-
-  <!-- BOOKS -->
-  <section class="section section-tint" id="books">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Books</p>
-        <h2>Read the longer work</h2>
-        <p class="section-lede">Fiction and nonfiction. Kindle and paperback on Amazon. Use these links: a search for the name does not always find him.</p>
-      </div>
-
-      <div class="grid cols-3">
-        <article class="card book">
-          <div class="spine fiction" aria-hidden="true"></div>
-          <p class="kicker">Fiction · Kindle and paperback</p>
-          <h3>Chronicles of Mister Savage</h3>
-          <p>A man in his darkest chapter faces his shadow self, wakes up his spiritual energy, and masters himself instead of staying broken.</p>
-          <a class="link" href="https://www.amazon.com/dp/B0HQYH71K7" target="_blank" rel="noopener">Get it on Amazon <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="card book">
-          <div class="spine non" aria-hidden="true"></div>
-          <p class="kicker">Nonfiction · Kindle and paperback</p>
-          <h3>The Quantum Path</h3>
-          <p class="sub">Elevating Your Consciousness Through Energy and Intention</p>
-          <a class="link" href="https://www.amazon.com/dp/B0DPCV74F2" target="_blank" rel="noopener">Get it on Amazon <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="card book">
-          <div class="spine non" aria-hidden="true"></div>
-          <p class="kicker">Nonfiction · Kindle and paperback</p>
-          <h3>The All-Powerful Human</h3>
-          <p class="sub">Unlocking Spiritual Energy and Manifestation</p>
-          <a class="link" href="https://www.amazon.com/dp/B0DP1S71S1" target="_blank" rel="noopener">Get it on Amazon <span aria-hidden="true">→</span></a>
-        </article>
-      </div>
-
-      <div class="sub-head">
-        <h3>Coloring books</h3>
-        <p>Paperback on Amazon. A phrase on every page.</p>
-      </div>
-      <div class="grid cols-3">
-        <article class="card book">
-          <div class="spine kids" aria-hidden="true"></div>
-          <p class="kicker">Ages 3–5 · $9.99</p>
-          <h3>Big Trucks and Diggers</h3>
-          <p>Big, simple coloring books for kids ages 3–5, with a kind phrase on every page.</p>
-          <a class="link" href="https://www.amazon.com/dp/B0HTQQBW7P" target="_blank" rel="noopener">Get it on Amazon <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="card book">
-          <div class="spine kids" aria-hidden="true"></div>
-          <p class="kicker">Ages 3–5 · $9.99</p>
-          <h3>Baby Dinosaurs</h3>
-          <p>Big, simple coloring books for kids ages 3–5, with a kind phrase on every page.</p>
-          <a class="link" href="https://www.amazon.com/dp/B0HV1FQ7MB" target="_blank" rel="noopener">Get it on Amazon <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="card book">
-          <div class="spine adults" aria-hidden="true"></div>
-          <p class="kicker">Adults · $11.99</p>
-          <h3>Bold &amp; Easy Cozy Bookshop</h3>
-          <p>50 relaxing coloring scenes, with an inspirational phrase on every page.</p>
-          <a class="link" href="https://www.amazon.com/dp/B0HV25DXDT" target="_blank" rel="noopener">Get it on Amazon <span aria-hidden="true">→</span></a>
-        </article>
-      </div>
-
-      <div class="soon">
-        <p class="kicker">Coming soon</p>
-        <p><strong>Hard Days Build Hard People</strong> and <strong>One Day at a Time</strong> — adult motivational coloring books, $11.99.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- COACHING -->
-  <section class="section wrap" id="coaching">
-    <div class="coach">
-      <div class="coach-copy">
-        <p class="eyebrow on-dark">One to one</p>
-        <h2>The next step after the free courses</h2>
-        <p>A 1:1 AI agent coaching call, 60 minutes. Bring the job you keep putting off. We work on your setup, not on theory.</p>
-        <p class="coach-price">$150</p>
-        <div class="hero-actions">
-          <a class="btn btn-light" href="https://ayemendez.gumroad.com" target="_blank" rel="noopener">Book the call</a>
-          <a class="btn btn-ghost" href="https://ayemendez.gumroad.com" target="_blank" rel="noopener">The All-Powerful Human course · $9+</a>
-        </div>
-      </div>
-      <div class="coach-side" aria-hidden="true">
-        <div class="badge">60<span>minutes</span></div>
+  <!-- WHO MADE IT -->
+  <section class="section wrap" id="maker">
+    <div class="maker">
+      <p class="eyebrow on-dark">Who made it</p>
+      <h2>Mendez Holliday</h2>
+      <p class="maker-byline">Author, Professional, and Human.</p>
+      <p>He writes about reentry and self-mastery, makes free AI courses in plain words, and builds in the open. NeonDash is one of those builds, made with an AI agent called Buffy.</p>
+      <p class="tagline">The magic is in the sharing.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="https://ayemysavage.github.io/mendez/">Books, courses and the call</a>
+        <a class="btn btn-ghost" href="https://www.tiktok.com/@therealmendezholliday" target="_blank" rel="noopener">One video a day</a>
       </div>
     </div>
   </section>
@@ -329,9 +183,8 @@
       <nav class="footer-nav" aria-label="Footer">
         <a href="#game">The game</a>
         <a href="#build">How it was built</a>
-        <a href="#courses">Free courses</a>
-        <a href="#books">Books</a>
-        <a href="https://ayemendez.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+        <a href="#maker">Who made it</a>
+        <a href="https://ayemysavage.github.io/mendez/">Mendez</a>
       </nav>
     </div>
     <p class="footer-small">Follow <a href="https://www.tiktok.com/@therealmendezholliday" target="_blank" rel="noopener">@therealmendezholliday</a> for one talking video a day.</p>
