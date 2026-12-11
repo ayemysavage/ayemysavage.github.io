@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.150",
+ "version": "v0.0.17.151",
  "menu": 17,
- "place": 150,
- "published": 150,
+ "place": 151,
+ "published": 151,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Make the pieces solid and give the respawn one owner",
+ "commit": "Keep the course under a shattered pile and hold a run on its start line",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
