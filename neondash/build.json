@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.154",
+ "version": "v0.0.17.155",
  "menu": 17,
- "place": 154,
- "published": 154,
+ "place": 155,
+ "published": 155,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Take the lobby camera back by hand after a loss",
+ "commit": "Remove the temporary walk-back reports",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
