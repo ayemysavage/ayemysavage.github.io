@@ -1,15 +1,15 @@
 {
- "version": "v0.0.14.126",
- "menu": 14,
- "place": 126,
- "published": 126,
+ "version": "v0.0.15.127",
+ "menu": 15,
+ "place": 127,
+ "published": 127,
  "modules": 43,
  "harnesses": 9,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Keep the run's track playing through the loss card instead of restarting it",
+ "commit": "Let a lone player find a race, and say what the shop and hazards mean",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
