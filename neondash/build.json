@@ -1,15 +1,15 @@
 {
- "version": "v0.0.15.127",
+ "version": "v0.0.15.128",
  "menu": 15,
- "place": 127,
- "published": 127,
- "modules": 43,
+ "place": 128,
+ "published": 128,
+ "modules": 44,
  "harnesses": 9,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Let a lone player find a race, and say what the shop and hazards mean",
+ "commit": "Teach a new player from the lobby until their first run is finished",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
