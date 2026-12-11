@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.134",
+ "version": "v0.0.17.135",
  "menu": 17,
- "place": 134,
- "published": 134,
+ "place": 135,
+ "published": 135,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Hang the race pads on the lobby walls and rank savage runs on their own board",
+ "commit": "Scale the tall cards to the window and keep MENU off the how-to card",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
