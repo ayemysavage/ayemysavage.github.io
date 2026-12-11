@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.153",
+ "version": "v0.0.17.154",
  "menu": 17,
- "place": 153,
- "published": 153,
+ "place": 154,
+ "published": 154,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Let the walk back end the held view, and say what it did with the body",
+ "commit": "Take the lobby camera back by hand after a loss",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
