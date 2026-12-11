@@ -1,15 +1,15 @@
 {
- "version": "v0.0.14.118",
+ "version": "v0.0.14.119",
  "menu": 14,
- "place": 118,
- "published": 118,
+ "place": 119,
+ "published": 119,
  "modules": 43,
  "harnesses": 9,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Clear the lobby's top edge so the how-to-play card is no longer covered",
+ "commit": "Pass the zen pad its own handler so pressing it starts a run",
  "commitDate": "2026-12-10",
  "generated": "2026-12-11"
 }
