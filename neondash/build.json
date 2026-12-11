@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.152",
+ "version": "v0.0.17.153",
  "menu": 17,
- "place": 152,
- "published": 152,
+ "place": 153,
+ "published": 153,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Put the player back on the pad when they walk back to the lobby",
+ "commit": "Let the walk back end the held view, and say what it did with the body",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
