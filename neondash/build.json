@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.137",
+ "version": "v0.0.17.138",
  "menu": 17,
- "place": 137,
- "published": 137,
+ "place": 138,
+ "published": 138,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Make the how-to card opaque so the touch buttons stop showing through its text",
+ "commit": "Measure a card once before scaling it so its text stops resizing each frame",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
