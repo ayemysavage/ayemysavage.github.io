@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.140",
+ "version": "v0.0.17.141",
  "menu": 17,
- "place": 140,
- "published": 140,
+ "place": 141,
+ "published": 141,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Separate the race pads into seven coloured doors and keep the gate inside the window",
+ "commit": "Draw the pad labels over the world and say on the gate when there is more to scroll",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
