@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.139",
+ "version": "v0.0.17.140",
  "menu": 17,
- "place": 139,
- "published": 139,
+ "place": 140,
+ "published": 140,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Make the how-to a loading gate that holds the body until GOT IT, with a wordmark splash for players who know the game",
+ "commit": "Separate the race pads into seven coloured doors and keep the gate inside the window",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
