@@ -1,15 +1,15 @@
 {
- "version": "v0.0.14.122",
+ "version": "v0.0.14.123",
  "menu": 14,
- "place": 122,
- "published": 122,
+ "place": 123,
+ "published": 123,
  "modules": 43,
  "harnesses": 9,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Give the run a playlist and hold its music under the loss card",
+ "commit": "Draw each run's track at random instead of walking the list",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
