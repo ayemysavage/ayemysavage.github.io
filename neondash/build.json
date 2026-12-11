@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.142",
+ "version": "v0.0.17.143",
  "menu": 17,
- "place": 142,
- "published": 142,
+ "place": 143,
+ "published": 143,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Hide the gate's scroll hint once the reader has reached the last rule",
+ "commit": "Keep the touch lean through the buttons and break the body on the last strike",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
