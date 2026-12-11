@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.136",
+ "version": "v0.0.17.137",
  "menu": 17,
- "place": 136,
- "published": 136,
+ "place": 137,
+ "published": 137,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Cut the loss card back to the run's own numbers so it reads at full size",
+ "commit": "Make the how-to card opaque so the touch buttons stop showing through its text",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
