@@ -1,15 +1,15 @@
 {
- "version": "v0.0.14.117",
+ "version": "v0.0.14.118",
  "menu": 14,
- "place": 117,
- "published": 117,
+ "place": 118,
+ "published": 118,
  "modules": 43,
  "harnesses": 9,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Give the course a zen pad for players who want the run without the stakes",
+ "commit": "Clear the lobby's top edge so the how-to-play card is no longer covered",
  "commitDate": "2026-12-10",
  "generated": "2026-12-11"
 }
