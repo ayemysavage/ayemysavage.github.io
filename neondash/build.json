@@ -1,15 +1,15 @@
 {
- "version": "v0.0.17.156",
+ "version": "v0.0.17.157",
  "menu": 17,
- "place": 156,
- "published": 156,
+ "place": 157,
+ "published": 157,
  "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Take the race result card's CLOSE through the walk back",
+ "commit": "Rebuild the run HUD around the distance",
  "commitDate": "2026-12-11",
  "generated": "2026-12-11"
 }
