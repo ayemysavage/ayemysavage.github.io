@@ -3,13 +3,13 @@
  "menu": 18,
  "place": 160,
  "published": 160,
- "modules": 43,
+ "modules": 45,
  "harnesses": 10,
  "lanes": 5,
  "pads": 7,
  "speed": 34,
  "layout": "1 hr",
- "commit": "Give the in-run menu its own two options.",
- "commitDate": "2026-12-11",
+ "commit": "Give the course a seam: the parts and the lobby leave Course",
+ "commitDate": "2026-12-12",
  "generated": "2026-12-12"
 }
